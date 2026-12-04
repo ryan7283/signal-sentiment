@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T15:25:06.856Z",
+  "generatedAt": "2026-12-04T21:18:54.933Z",
   "tickerCount": 15,
   "version": "9.0",
   "vix": {
-    "value": 18.38,
+    "value": 18.46,
     "zone": "normal",
     "label": "NORMAL",
     "advice": "Normal market — maintain current allocations"
@@ -31,7 +31,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.11,
-      "analyzedAt": "2026-12-03T15:23:30.775Z",
+      "analyzedAt": "2026-12-04T21:16:13.248Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -43,9 +43,9 @@
         "insiderSignal": "bearish",
         "insiderNote": "186 open-market sale(s) vs 19 purchase(s) — last 180 days",
         "hedgeFundSignal": "bullish",
-        "hedgeFundNote": "1860 fund(s) increasing positions vs 1153 decreasing — 2026-09-30T00:00:00.000 · Top: FMR LLC",
-        "hedgeFundBuys": 1860,
-        "hedgeFundSells": 1153,
+        "hedgeFundNote": "1861 fund(s) increasing positions vs 1154 decreasing — 2026-09-30T00:00:00.000 · Top: FMR LLC",
+        "hedgeFundBuys": 1861,
+        "hedgeFundSells": 1154,
         "topHedgeFund": "FMR LLC",
         "hasGovContracts": true,
         "govContractNote": "49 contract(s) · $488.1M total — last 12mo",
@@ -55,7 +55,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:23:47.067Z"
+        "lastUpdated": "2026-12-04T21:16:41.525Z"
       },
       "analyst": {
         "available": false,
@@ -84,7 +84,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.19,
-      "analyzedAt": "2026-12-03T15:23:48.397Z",
+      "analyzedAt": "2026-12-04T21:16:42.867Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -96,8 +96,8 @@
         "insiderSignal": "bullish",
         "insiderNote": "24 open-market purchase(s) vs 14 sale(s) — last 180 days",
         "hedgeFundSignal": "bullish",
-        "hedgeFundNote": "377 fund(s) increasing positions vs 265 decreasing — 2026-09-30T00:00:00.000 · Top: CITADEL ADVISORS LLC",
-        "hedgeFundBuys": 377,
+        "hedgeFundNote": "378 fund(s) increasing positions vs 265 decreasing — 2026-09-30T00:00:00.000 · Top: CITADEL ADVISORS LLC",
+        "hedgeFundBuys": 378,
         "hedgeFundSells": 265,
         "topHedgeFund": "CITADEL ADVISORS LLC",
         "hasGovContracts": false,
@@ -108,7 +108,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:23:55.264Z"
+        "lastUpdated": "2026-12-04T21:16:51.035Z"
       },
       "analyst": {
         "available": false,
@@ -137,7 +137,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.19,
-      "analyzedAt": "2026-12-03T15:23:56.582Z",
+      "analyzedAt": "2026-12-04T21:16:52.381Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -161,7 +161,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:23:59.693Z"
+        "lastUpdated": "2026-12-04T21:16:55.529Z"
       },
       "analyst": {
         "available": false,
@@ -190,7 +190,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.19,
-      "analyzedAt": "2026-12-03T15:24:01.028Z",
+      "analyzedAt": "2026-12-04T21:16:56.865Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -202,9 +202,9 @@
         "insiderSignal": "bullish",
         "insiderNote": "19 open-market purchase(s) vs 15 sale(s) — last 180 days · MILLER DOUGLAS S",
         "hedgeFundSignal": "bullish",
-        "hedgeFundNote": "278 fund(s) increasing positions vs 271 decreasing — 2026-09-30T00:00:00.000 · Top: VIKING GLOBAL INVESTORS LP",
+        "hedgeFundNote": "278 fund(s) increasing positions vs 272 decreasing — 2026-09-30T00:00:00.000 · Top: VIKING GLOBAL INVESTORS LP",
         "hedgeFundBuys": 278,
-        "hedgeFundSells": 271,
+        "hedgeFundSells": 272,
         "topHedgeFund": "VIKING GLOBAL INVESTORS LP",
         "hasGovContracts": false,
         "govContractNote": "No government contracts found",
@@ -214,7 +214,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:24:05.693Z"
+        "lastUpdated": "2026-12-04T21:17:01.852Z"
       },
       "analyst": {
         "available": false,
@@ -243,7 +243,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.11,
-      "analyzedAt": "2026-12-03T15:24:07.057Z",
+      "analyzedAt": "2026-12-04T21:17:03.161Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -255,8 +255,8 @@
         "insiderSignal": "bearish",
         "insiderNote": "1639 open-market sale(s) vs 25 purchase(s) — last 180 days",
         "hedgeFundSignal": "bullish",
-        "hedgeFundNote": "1352 fund(s) increasing positions vs 1186 decreasing — 2026-09-30T00:00:00.000 · Top: FMR LLC",
-        "hedgeFundBuys": 1352,
+        "hedgeFundNote": "1354 fund(s) increasing positions vs 1186 decreasing — 2026-09-30T00:00:00.000 · Top: FMR LLC",
+        "hedgeFundBuys": 1354,
         "hedgeFundSells": 1186,
         "topHedgeFund": "FMR LLC",
         "hasGovContracts": false,
@@ -267,7 +267,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:24:22.311Z"
+        "lastUpdated": "2026-12-04T21:17:53.648Z"
       },
       "analyst": {
         "available": false,
@@ -296,7 +296,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.25,
-      "analyzedAt": "2026-12-03T15:24:23.624Z",
+      "analyzedAt": "2026-12-04T21:17:54.992Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -308,9 +308,9 @@
         "insiderSignal": "bullish",
         "insiderNote": "9 open-market purchase(s) vs 0 sale(s) — last 180 days",
         "hedgeFundSignal": "bullish",
-        "hedgeFundNote": "415 fund(s) increasing positions vs 273 decreasing — 2026-09-30T00:00:00.000 · Top: CITADEL ADVISORS LLC",
+        "hedgeFundNote": "415 fund(s) increasing positions vs 274 decreasing — 2026-09-30T00:00:00.000 · Top: CITADEL ADVISORS LLC",
         "hedgeFundBuys": 415,
-        "hedgeFundSells": 273,
+        "hedgeFundSells": 274,
         "topHedgeFund": "CITADEL ADVISORS LLC",
         "hasGovContracts": false,
         "govContractNote": "No government contracts found",
@@ -320,7 +320,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:24:27.754Z"
+        "lastUpdated": "2026-12-04T21:17:59.404Z"
       },
       "analyst": {
         "available": false,
@@ -349,7 +349,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": -0.01,
-      "analyzedAt": "2026-12-03T15:24:29.162Z",
+      "analyzedAt": "2026-12-04T21:18:00.741Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -361,9 +361,9 @@
         "insiderSignal": "bearish",
         "insiderNote": "85 open-market sale(s) vs 35 purchase(s) — last 180 days",
         "hedgeFundSignal": "bullish",
-        "hedgeFundNote": "3148 fund(s) increasing positions vs 2485 decreasing — 2026-09-30T00:00:00.000 · Top: UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
-        "hedgeFundBuys": 3148,
-        "hedgeFundSells": 2485,
+        "hedgeFundNote": "3151 fund(s) increasing positions vs 2487 decreasing — 2026-09-30T00:00:00.000 · Top: UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
+        "hedgeFundBuys": 3151,
+        "hedgeFundSells": 2487,
         "topHedgeFund": "UBS AM, a distinct business unit of UBS ASSET MANAGEMENT AMERICAS LLC",
         "hasGovContracts": false,
         "govContractNote": "No government contracts found",
@@ -373,7 +373,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:24:37.810Z"
+        "lastUpdated": "2026-12-04T21:18:11.601Z"
       },
       "analyst": {
         "available": false,
@@ -402,7 +402,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.13,
-      "analyzedAt": "2026-12-03T15:24:39.137Z",
+      "analyzedAt": "2026-12-04T21:18:12.911Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -414,9 +414,9 @@
         "insiderSignal": "bullish",
         "insiderNote": "12 open-market purchase(s) vs 4 sale(s) — last 180 days · HAMILTON DANA",
         "hedgeFundSignal": "bullish",
-        "hedgeFundNote": "187 fund(s) increasing positions vs 183 decreasing — 2026-09-30T00:00:00.000 · Top: Point72 Asset Management, L.P.",
+        "hedgeFundNote": "187 fund(s) increasing positions vs 184 decreasing — 2026-09-30T00:00:00.000 · Top: Point72 Asset Management, L.P.",
         "hedgeFundBuys": 187,
-        "hedgeFundSells": 183,
+        "hedgeFundSells": 184,
         "topHedgeFund": "Point72 Asset Management, L.P.",
         "hasGovContracts": false,
         "govContractNote": "No government contracts found",
@@ -426,7 +426,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:24:44.185Z"
+        "lastUpdated": "2026-12-04T21:18:18.564Z"
       },
       "analyst": {
         "available": false,
@@ -455,7 +455,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.05,
-      "analyzedAt": "2026-12-03T15:24:45.500Z",
+      "analyzedAt": "2026-12-04T21:18:19.885Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -467,9 +467,9 @@
         "insiderSignal": "bearish",
         "insiderNote": "94 open-market sale(s) vs 5 purchase(s) — last 180 days",
         "hedgeFundSignal": "bullish",
-        "hedgeFundNote": "661 fund(s) increasing positions vs 458 decreasing — 2026-09-30T00:00:00.000 · Top: CITADEL ADVISORS LLC",
+        "hedgeFundNote": "661 fund(s) increasing positions vs 459 decreasing — 2026-09-30T00:00:00.000 · Top: CITADEL ADVISORS LLC",
         "hedgeFundBuys": 661,
-        "hedgeFundSells": 458,
+        "hedgeFundSells": 459,
         "topHedgeFund": "CITADEL ADVISORS LLC",
         "hasGovContracts": true,
         "govContractNote": "3 contract(s) · $29.7M total — last 12mo",
@@ -479,7 +479,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:24:50.394Z"
+        "lastUpdated": "2026-12-04T21:18:26.178Z"
       },
       "analyst": {
         "available": false,
@@ -508,7 +508,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.19,
-      "analyzedAt": "2026-12-03T15:24:51.799Z",
+      "analyzedAt": "2026-12-04T21:18:27.508Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -520,8 +520,8 @@
         "insiderSignal": "bullish",
         "insiderNote": "3 open-market purchase(s) vs 1 sale(s) — last 180 days",
         "hedgeFundSignal": "bullish",
-        "hedgeFundNote": "560 fund(s) increasing positions vs 221 decreasing — 2026-09-30T00:00:00.000 · Top: Orbis Allan Gray Ltd",
-        "hedgeFundBuys": 560,
+        "hedgeFundNote": "561 fund(s) increasing positions vs 221 decreasing — 2026-09-30T00:00:00.000 · Top: Orbis Allan Gray Ltd",
+        "hedgeFundBuys": 561,
         "hedgeFundSells": 221,
         "topHedgeFund": "Orbis Allan Gray Ltd",
         "hasGovContracts": false,
@@ -532,7 +532,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:24:55.947Z"
+        "lastUpdated": "2026-12-04T21:18:44.226Z"
       },
       "analyst": {
         "available": false,
@@ -561,7 +561,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.19,
-      "analyzedAt": "2026-12-03T15:24:57.266Z",
+      "analyzedAt": "2026-12-04T21:18:45.558Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -585,7 +585,7 @@
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:25:00.458Z"
+        "lastUpdated": "2026-12-04T21:18:48.510Z"
       },
       "analyst": {
         "available": false,
@@ -614,7 +614,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0,
-      "analyzedAt": "2026-12-03T15:25:01.782Z",
+      "analyzedAt": "2026-12-04T21:18:49.812Z",
       "institutional": {
         "source": "N/A — ETF",
         "available": false,
@@ -626,7 +626,7 @@
         "hedgeFundNote": "ETFs tracked differently",
         "instNote": "ETFs do not have insider or congressional data",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:25:01.782Z"
+        "lastUpdated": "2026-12-04T21:18:49.812Z"
       },
       "analyst": {
         "available": false,
@@ -655,7 +655,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0,
-      "analyzedAt": "2026-12-03T15:25:03.086Z",
+      "analyzedAt": "2026-12-04T21:18:51.137Z",
       "institutional": {
         "source": "N/A — ETF",
         "available": false,
@@ -667,7 +667,7 @@
         "hedgeFundNote": "ETFs tracked differently",
         "instNote": "ETFs do not have insider or congressional data",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:25:03.086Z"
+        "lastUpdated": "2026-12-04T21:18:51.137Z"
       },
       "analyst": {
         "available": false,
@@ -696,7 +696,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0,
-      "analyzedAt": "2026-12-03T15:25:04.369Z",
+      "analyzedAt": "2026-12-04T21:18:52.436Z",
       "institutional": {
         "source": "N/A — ETF",
         "available": false,
@@ -708,7 +708,7 @@
         "hedgeFundNote": "ETFs tracked differently",
         "instNote": "ETFs do not have insider or congressional data",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:25:04.369Z"
+        "lastUpdated": "2026-12-04T21:18:52.436Z"
       },
       "analyst": {
         "available": false,
@@ -737,7 +737,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0,
-      "analyzedAt": "2026-12-03T15:25:05.656Z",
+      "analyzedAt": "2026-12-04T21:18:53.733Z",
       "institutional": {
         "source": "N/A — ETF",
         "available": false,
@@ -749,7 +749,7 @@
         "hedgeFundNote": "ETFs tracked differently",
         "instNote": "ETFs do not have insider or congressional data",
         "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-03T15:25:05.656Z"
+        "lastUpdated": "2026-12-04T21:18:53.733Z"
       },
       "analyst": {
         "available": false,
