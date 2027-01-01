@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T20:20:57.419Z",
+  "generatedAt": "2027-01-01T20:38:47.426Z",
   "tickerCount": 15,
   "version": "9.0",
   "vix": {
-    "value": 16.82,
+    "value": 17.69,
     "zone": "normal",
     "label": "NORMAL",
     "advice": "Normal market — maintain current allocations"
@@ -31,7 +31,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.11,
-      "analyzedAt": "2026-12-31T20:18:33.590Z",
+      "analyzedAt": "2027-01-01T20:36:58.773Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -48,14 +48,14 @@
         "hedgeFundSells": 1143,
         "topHedgeFund": "FMR LLC",
         "hasGovContracts": true,
-        "govContractNote": "36 contract(s) · $466.2M total — last 12mo",
-        "govContractTotal": 466223207.43,
+        "govContractNote": "35 contract(s) · $466.0M total — last 12mo",
+        "govContractTotal": 466023207.43,
         "lobbyingNote": "$11.9M lobbying spend — last 12mo",
         "lobbyingTotal": 11925000,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:18:47.445Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:37:14.437Z"
       },
       "analyst": {
         "available": false,
@@ -84,7 +84,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.05,
-      "analyzedAt": "2026-12-31T20:18:48.781Z",
+      "analyzedAt": "2027-01-01T20:37:15.836Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -107,8 +107,8 @@
         "lobbyingTotal": 0,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:18:56.713Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:37:23.366Z"
       },
       "analyst": {
         "available": false,
@@ -137,7 +137,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.19,
-      "analyzedAt": "2026-12-31T20:18:58.055Z",
+      "analyzedAt": "2027-01-01T20:37:24.722Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -160,8 +160,8 @@
         "lobbyingTotal": 0,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:19:01.321Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:37:27.817Z"
       },
       "analyst": {
         "available": false,
@@ -190,7 +190,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.19,
-      "analyzedAt": "2026-12-31T20:19:02.647Z",
+      "analyzedAt": "2027-01-01T20:37:29.208Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -213,8 +213,8 @@
         "lobbyingTotal": 0,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:19:21.941Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:37:33.788Z"
       },
       "analyst": {
         "available": false,
@@ -243,7 +243,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.11,
-      "analyzedAt": "2026-12-31T20:19:23.271Z",
+      "analyzedAt": "2027-01-01T20:37:35.131Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -266,8 +266,8 @@
         "lobbyingTotal": 0,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:19:48.083Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:37:57.727Z"
       },
       "analyst": {
         "available": false,
@@ -296,7 +296,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.18,
-      "analyzedAt": "2026-12-31T20:19:49.429Z",
+      "analyzedAt": "2027-01-01T20:37:59.100Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -319,8 +319,8 @@
         "lobbyingTotal": 0,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:00.952Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:06.650Z"
       },
       "analyst": {
         "available": false,
@@ -349,7 +349,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": -0.01,
-      "analyzedAt": "2026-12-31T20:20:02.283Z",
+      "analyzedAt": "2027-01-01T20:38:07.984Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -372,8 +372,8 @@
         "lobbyingTotal": 20720000,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:27.699Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:18.404Z"
       },
       "analyst": {
         "available": false,
@@ -402,7 +402,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.19,
-      "analyzedAt": "2026-12-31T20:20:29.039Z",
+      "analyzedAt": "2027-01-01T20:38:19.772Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -425,8 +425,8 @@
         "lobbyingTotal": 0,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:35.086Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:24.904Z"
       },
       "analyst": {
         "available": false,
@@ -455,7 +455,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.05,
-      "analyzedAt": "2026-12-31T20:20:36.435Z",
+      "analyzedAt": "2027-01-01T20:38:26.260Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -478,8 +478,8 @@
         "lobbyingTotal": 1920000,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:40.922Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:31.210Z"
       },
       "analyst": {
         "available": false,
@@ -508,7 +508,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.12,
-      "analyzedAt": "2026-12-31T20:20:42.249Z",
+      "analyzedAt": "2027-01-01T20:38:32.596Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -531,8 +531,8 @@
         "lobbyingTotal": 0,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:46.534Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:36.679Z"
       },
       "analyst": {
         "available": false,
@@ -561,7 +561,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0.19,
-      "analyzedAt": "2026-12-31T20:20:47.873Z",
+      "analyzedAt": "2027-01-01T20:38:38.062Z",
       "institutional": {
         "source": "Quiver Quant",
         "available": true,
@@ -584,8 +584,8 @@
         "lobbyingTotal": 0,
         "offExchangeSignal": "bullish",
         "offExchangeNote": "Low short activity: 0.0% avg short ratio — last 30 days",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:50.951Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:40.991Z"
       },
       "analyst": {
         "available": false,
@@ -614,7 +614,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0,
-      "analyzedAt": "2026-12-31T20:20:52.322Z",
+      "analyzedAt": "2027-01-01T20:38:42.332Z",
       "institutional": {
         "source": "N/A — ETF",
         "available": false,
@@ -625,8 +625,8 @@
         "hedgeFundSignal": "neutral",
         "hedgeFundNote": "ETFs tracked differently",
         "instNote": "ETFs do not have insider or congressional data",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:52.322Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:42.332Z"
       },
       "analyst": {
         "available": false,
@@ -655,7 +655,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0,
-      "analyzedAt": "2026-12-31T20:20:53.617Z",
+      "analyzedAt": "2027-01-01T20:38:43.631Z",
       "institutional": {
         "source": "N/A — ETF",
         "available": false,
@@ -666,8 +666,8 @@
         "hedgeFundSignal": "neutral",
         "hedgeFundNote": "ETFs tracked differently",
         "instNote": "ETFs do not have insider or congressional data",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:53.617Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:43.631Z"
       },
       "analyst": {
         "available": false,
@@ -696,7 +696,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0,
-      "analyzedAt": "2026-12-31T20:20:54.922Z",
+      "analyzedAt": "2027-01-01T20:38:44.923Z",
       "institutional": {
         "source": "N/A — ETF",
         "available": false,
@@ -707,8 +707,8 @@
         "hedgeFundSignal": "neutral",
         "hedgeFundNote": "ETFs tracked differently",
         "instNote": "ETFs do not have insider or congressional data",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:54.922Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:44.923Z"
       },
       "analyst": {
         "available": false,
@@ -737,7 +737,7 @@
       "sentimentDelta": 0,
       "arrow": "→",
       "compositeScore": 0,
-      "analyzedAt": "2026-12-31T20:20:56.219Z",
+      "analyzedAt": "2027-01-01T20:38:46.225Z",
       "institutional": {
         "source": "N/A — ETF",
         "available": false,
@@ -748,8 +748,8 @@
         "hedgeFundSignal": "neutral",
         "hedgeFundNote": "ETFs tracked differently",
         "instNote": "ETFs do not have insider or congressional data",
-        "quarterCovered": "Q4 2026",
-        "lastUpdated": "2026-12-31T20:20:56.219Z"
+        "quarterCovered": "Q1 2027",
+        "lastUpdated": "2027-01-01T20:38:46.225Z"
       },
       "analyst": {
         "available": false,
